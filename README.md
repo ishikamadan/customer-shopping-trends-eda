@@ -10,4 +10,4 @@ revenue drivers and customer behavior patterns.
 - Discounts do not meaningfully increase average purchase value
 
 ## Files
-- `shopping_trends_analysis.ipynb` — full analysis notebook
+- `shopping_trends_analysis-2` — full analysis notebook
